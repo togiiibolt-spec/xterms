@@ -1,0 +1,16 @@
+-d
+/tmp/all
+-Xmaxerrs
+2000
+src/main/java/net/xterms/skyblock/Commands.java
+src/main/java/net/xterms/skyblock/CustomItem.java
+src/main/java/net/xterms/skyblock/Database.java
+src/main/java/net/xterms/skyblock/Graveyard.java
+src/main/java/net/xterms/skyblock/Items.java
+src/main/java/net/xterms/skyblock/Listeners.java
+src/main/java/net/xterms/skyblock/Menus.java
+src/main/java/net/xterms/skyblock/Skill.java
+src/main/java/net/xterms/skyblock/Skills.java
+src/main/java/net/xterms/skyblock/Text.java
+src/main/java/net/xterms/skyblock/Worlds.java
+src/main/java/net/xterms/skyblock/XTermsSkyblock.java

@@ -1,0 +1,12 @@
+starting-coins: 100
+island:
+  radius: 64        # keep below 200; islands are 512 blocks apart
+graveyard:
+  max-mobs: 18
+  boss-interval-seconds: 600
+mobs:
+  zombie:    { name: "Zombie",             health: 30,  damage: 4,  defense: 0,  xp: 8,   coins: 3,   weight: 50 }
+  ghoul:     { name: "Crypt Ghoul",        health: 70,  damage: 6,  defense: 15, xp: 20,  coins: 8,   weight: 25 }
+  knight:    { name: "Undead Knight",      health: 120, damage: 9,  defense: 50, xp: 45,  coins: 18,  weight: 18 }
+  champion:  { name: "Graveyard Champion", health: 220, damage: 12, defense: 40, xp: 90,  coins: 40,  weight: 7 }
+  boss:      { name: "Crypt Boss",         health: 900, damage: 18, defense: 80, xp: 600, coins: 500, weight: 0 }

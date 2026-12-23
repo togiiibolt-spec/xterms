@@ -1,0 +1,30 @@
+name: XTermsSkyblock
+version: '0.3.0'
+main: net.xterms.skyblock.XTermsSkyblock
+api-version: '26.3'
+libraries:
+  - org.xerial:sqlite-jdbc:3.47.1.0
+commands:
+  sb: { description: Open the SkyBlock menu }
+  is: { description: "Your island", usage: "/is [visit <player>|open|close]" }
+  hub: { description: Go to the hub }
+  spawn: { description: Go to the hub }
+  warp: { description: Travel, usage: "/warp <hub|island|graveyard>" }
+  bank: { description: Bank, usage: "/bank [deposit|withdraw <amount|all>]" }
+  ah: { description: Auction House, aliases: [auction], usage: "/ah [sell|auction <price> [hours] | search <text>]" }
+  bz: { description: Bazaar, aliases: [bazaar], usage: "/bz [buy|sell <item> <amount> <price> | orders | claim]" }
+  collections: { description: View collections }
+  quests: { description: Daily quests }
+  pets: { description: Pets }
+  minions: { description: Minions }
+  skills: { description: View skills }
+  profile: { description: View your profile }
+  xterms:
+    description: XTERMS admin
+    usage: "/xterms <reload|give|coins|setskill>"
+permissions:
+  xterms.admin.reload: { default: op }
+  xterms.admin.give: { default: op }
+  xterms.admin.coins: { default: op }
+  xterms.admin.setskill: { default: op }
+  xterms.admin.bypass: { default: false }
